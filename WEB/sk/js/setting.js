@@ -1,0 +1,77 @@
+"use strict";
+
+const idWeb = 1;
+const fanSet = {
+  "1" : { // номер шины
+// idFanTopic - номер фанкойла на шине
+// "2" - номер фанкойла в веб интерфейсе
+// top: 155, left: 335, - коорденаты фанкойла в веб интерфейсе
+    "0" : { idFanTopic: 0, top: 155, left: 214,},
+    "1" : { idFanTopic: 1, top: 215, left: 200,},
+    "2" : { idFanTopic: 2, top: 225, left: 265,},
+    "3" : { idFanTopic: 3, top: 205, left: 275,},
+    "4" : { idFanTopic: 4, top: 225, left: 320,},
+    "5" : { idFanTopic: 5, top: 245, left: 310,},
+    "6" : { idFanTopic: 6, top: 290, left: 290,},
+    "7" : { idFanTopic: 7, top: 258, left: 285,},
+    "8" : { idFanTopic: 8, top: 246, left: 258,},
+    "9" : { idFanTopic: 9, top: 266, left: 175,},
+    "10" : { idFanTopic: 10, top: 340, left: 260,},
+    "11" : { idFanTopic: 11, top: 370, left: 245,},
+    "12" : { idFanTopic: 12, top: 322, left: 145,},
+    "13" : { idFanTopic: 13, top: 358, left: 140,},
+    "14" : { idFanTopic: 14, top: 395, left: 92,},
+    "15" : { idFanTopic: 15, top: 465, left: 160,},
+    "16" : { idFanTopic: 16, top: 433, left: 106,},
+    "17" : { idFanTopic: 17, top: 475, left: 195,},
+    "18" : { idFanTopic: 18, top: 507, left: 115,},
+    "19" : { idFanTopic: 19, top: 480, left: 60,},
+    "20" : { idFanTopic: 20, top: 420, left: 25,},
+    "21" : { idFanTopic: 21, top: 385, left: 40,},
+    "22" : { idFanTopic: 22, top: 340, left: 50,},
+    "23" : { idFanTopic: 23, top: 315, left: 75,},
+    "24" : { idFanTopic: 24, top: 280, left: 75,},
+    "25" : { idFanTopic: 25, top: 262, left: 100,},
+    "26" : { idFanTopic: 26, top: 229, left: 113,},
+    "27" : { idFanTopic: 27, top: 194, left: 130,},
+    "28" : { idFanTopic: 28, top: 165, left: 130,},
+    "29" : { idFanTopic: 29, top: 145, left: 152,},
+    "30" : { idFanTopic: 30, top: 115, left: 145,},
+    "31" : { idFanTopic: 31, top: 90, left: 177,},
+    "32" : { idFanTopic: 32, top: 54, left: 175,},
+    "33" : { idFanTopic: 33, top: 30, left: 255,},
+    "34" : { idFanTopic: 34, top: 63, left: 330,},
+    "35" : { idFanTopic: 35, top: 115, left: 325,},
+    "36" : { idFanTopic: 36, top: 90, left: 395,},
+    "37" : { idFanTopic: 37, top: 120, left: 505,},
+    "38" : { idFanTopic: 38, top: 63, left: 520,},
+    "39" : { idFanTopic: 39, top: 25, left: 492,},
+    "40" : { idFanTopic: 40, top: 25, left: 525,},
+    "41" : { idFanTopic: 41, top: 25, left: 625,},
+    "42" : { idFanTopic: 42, top: 25, left: 690,},
+    "43" : { idFanTopic: 43, top: 63, left: 690,},
+    "44" : { idFanTopic: 44, top: 63, left: 615,},
+    "45" : { idFanTopic: 45, top: 100, left: 568,},
+    "46" : { idFanTopic: 46, top: 100, left: 600,},
+    "47" : { idFanTopic: 47, top: 166, left: 568,},
+    "48" : { idFanTopic: 48, top: 183, left: 543,},
+    "49" : { idFanTopic: 49, top: 100, left: 625,},
+    "50" : { idFanTopic: 50, top: 100, left: 655,},
+    "51" : { idFanTopic: 51, top: 95, left: 685,},
+    "52" : { idFanTopic: 52, top: 145, left: 710,},
+    "53" : { idFanTopic: 53, top: 145, left: 655,},
+    "54" : { idFanTopic: 54, top: 230, left: 535,},
+    "55" : { idFanTopic: 55, top: 230, left: 615,},
+    "56" : { idFanTopic: 56, top: 230, left: 670,},
+    "57" : { idFanTopic: 57, top: 176, left: 700,},
+    }
+}
+
+const options = {
+hostname: `${window.location.hostname}`,
+//hostname: `[2a02:6bf:1111:a04:1111:cce6:f43a:1111]`,
+//hostname: `11.11.11.111`,
+protocol: "mqtt",
+path: "/mqtt",
+port: 80
+};

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+        <meta name="description" content="М22 3 этаж">
+        <meta name="author" content="Александр Переверзев">
+        <link rel="shortcut icon" href="./sk/images/Icon.svg" type="image/svg">
+        <link rel = "stylesheet" href= "./sk/css/normalize.css">
+        <link rel = "stylesheet" href= "./sk/css/style.css">
+        <title>Фанкойлы</title>
+    </head>
+    <body class="page">
+        <header class="header">
+            <span class="header_title">М22 3 этаж</span>
+            <div class="descr_cont">
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: rgb(188, 188, 188);"></div>
+                    <span class="descr_title">- Выкл.</span>
+                </div>
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: #93a5fd;"></div>
+                    <span class="descr_title">- Охлажд.</span>
+                </div>
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: orange;"></div>
+                    <span class="descr_title">- Нагрев</span>
+                </div>
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: rgb(80, 205, 80);"></div>
+                    <span class="descr_title">- Вент.</span>
+                </div>
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: #04d6bc;"></div>
+                    <span class="descr_title">- Осушен.</span>
+                </div>
+                <div class="descr_item">
+                    <div class="BTM_FAN_min" style="background-color: #ff5c5c;"></div>
+                    <span class="descr_title">- Авария</span>
+                </div>
+            </div>
+            <div class="BTM_FANTIME"><span class="btm3_titleH" style="pointer-events: none">Расписание</span></div>
+            <div class="BTM_FANOLL"><span class="btm3_titleH" style="pointer-events: none">Управление всеми</span></div>
+            <span class="time_status">xx:xx | xx.xx.xxxx</span>
+        </header>
+        <main class="content">
+            <div class="cont">
+                <div class="map"></div>
+            </div>
+            <div class="view_off view_off1" data-off="1">
+                <div class="fan_set"></div>  
+            </div>
+            <div class="view_off view_off2" data-off2="1">
+                <div class="fan_set_oll">
+                    <div class="fan_set_cont_oll"></div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-set="0" data-name="PowerChek"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Вкл/Выкл</span>
+                        <div class="btm_cont" data-set="0">
+                            <div class="btm" data-name="PowerBTM" data-set="1"><img class="btm_img" src="./sk/images/ON.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-name="PowerBTM" data-set="0"><img class="btm_img" src="./sk/images/OFF.svg" style="pointer-events: none"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-set="0" data-name="tempChek"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Уставка темп.</span>
+                        <div class="btm_cont">
+                            <div class="btm" data-temp="0" data-name="tempBTM"><img class="btm_img" src="./sk/images/minus.svg" style="pointer-events: none"></div>
+                            <div class="btm btm2" ><span class="set_temp">22</span></div>
+                            <div class="btm" data-temp="1" data-name="tempBTM"><img class="btm_img" src="./sk/images/plus.svg" style="pointer-events: none"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-set="0" data-name="modeChek"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Режим работы</span>
+                        <div class="btm_cont" data-set="0">
+                            <div class="btm" data-set="0" data-name="modeBTM"><img class="btm_img" src="./sk/images/COLD.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-set="1" data-name="modeBTM"><img class="btm_img" src="./sk/images/HOT.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-set="2" data-name="modeBTM"><img class="btm_img" src="./sk/images/dry.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-set="3" data-name="modeBTM"><img class="btm_img" src="./sk/images/vent-mid.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-set="4" data-name="modeBTM"><img class="btm_img" src="./sk/images/AUT.svg" style="pointer-events: none"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-set="0" data-name="speedChek"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Скорость вент.</span>
+                        <div class="btm_cont" data-set="0">
+                            <div class="btm" data-set="1" data-name="speedBTM"><img class="btm_img" src="./sk/images/vent-low.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-set="2" data-name="speedBTM"><img class="btm_img" src="./sk/images/vent-mid.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-set="3" data-name="speedBTM"><img class="btm_img" src="./sk/images/vent-max.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-set="4" data-name="speedBTM"><img class="btm_img" src="./sk/images/AUT.svg" style="pointer-events: none" alt="airplane"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm5" data-name="enter"><span class="btm3_title" style="pointer-events: none">Установить</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view_off view_off_time" data-off3="1">
+                <div class="fan_set_time">
+                    <span class="fan_set_time_title">Расписание</span>
+                    <div class="fan_set_cont_time"></div>
+                    <div class="fan_set_cont_day">
+                        <span class="fan_set_title">Включать</span>
+                        <div class="BTN_day_cont">
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="1"><span class="btm3_title" style="pointer-events: none">ПН</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="2"><span class="btm3_title" style="pointer-events: none">ВТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="3"><span class="btm3_title" style="pointer-events: none">СР</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="4"><span class="btm3_title" style="pointer-events: none">ЧТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="5"><span class="btm3_title" style="pointer-events: none">ПТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="6"><span class="btm3_title" style="pointer-events: none">СБ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOn" data-set="1" data-item="7"><span class="btm3_title" style="pointer-events: none">ВС</span></div>
+                        </div>
+                        <div class="in_time"><span class="time_input" data-name="timeH">12</span>:<span class="time_input" data-name="timeM">25</span></div>
+                    </div>
+                    <div class="fan_set_cont_day">
+                        <span class="fan_set_title">Выключать</span>
+                        <div class="BTN_day_cont">
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="1"><span class="btm3_title" style="pointer-events: none">ПН</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="2"><span class="btm3_title" style="pointer-events: none">ВТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="3"><span class="btm3_title" style="pointer-events: none">СР</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="4"><span class="btm3_title" style="pointer-events: none">ЧТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="5"><span class="btm3_title" style="pointer-events: none">ПТ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="6"><span class="btm3_title" style="pointer-events: none">СБ</span></div>
+                            <div class="btm btm3" data-name="OnOffDayOff" data-set="1" data-item="7"><span class="btm3_title" style="pointer-events: none">ВС</span></div>
+                        </div>
+                        <div class="in_time"><span class="time_input" data-name="timeH">23</span>:<span class="time_input" data-name="timeM">03</span></div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-name="tempChek" data-set="1" ></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Уставка темп.</span>
+                        <div class="btm_cont">
+                            <div class="btm" data-name="tempBTM" data-temp="0"><img class="btm_img" src="./sk/images/minus.svg" style="pointer-events: none"></div>
+                            <div class="btm btm2" ><span class="set_temp">23</span></div>
+                            <div class="btm" data-name="tempBTM" data-temp="1"><img class="btm_img" src="./sk/images/plus.svg" style="pointer-events: none"></div>
+                        </div>
+                    </div>
+
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-name="modeChek" data-set="1"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Режим работы</span>
+                        <div class="btm_cont" data-set="0">
+                            <div class="btm" data-name="modeBTM" data-set="0"><img class="btm_img" src="./sk/images/COLD.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-name="modeBTM" data-set="1"><img class="btm_img" src="./sk/images/HOT.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-name="modeBTM" data-set="2"><img class="btm_img" src="./sk/images/dry.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-name="modeBTM" data-set="3"><img class="btm_img" src="./sk/images/vent-mid.svg" style="pointer-events: none"></div>
+                            <div class="btm" data-name="modeBTM" data-set="4"><img class="btm_img" src="./sk/images/AUT.svg" style="pointer-events: none"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_cont">
+                        <div class="btm btm_chek" data-set="1" data-name="speedChek"></div>
+                        <div class="btm_off"></div>
+                        <span class="fan_set_title">Скорость вент.</span>
+                        <div class="btm_cont" data-set="0">
+                            <div class="btm" data-name="speedBTM" data-set="1"><img class="btm_img" src="./sk/images/vent-low.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-name="speedBTM" data-set="2"><img class="btm_img" src="./sk/images/vent-mid.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-name="speedBTM" data-set="3"><img class="btm_img" src="./sk/images/vent-max.svg" style="pointer-events: none" alt="airplane"></div>
+                            <div class="btm" data-name="speedBTM" data-set="4"><img class="btm_img" src="./sk/images/AUT.svg" style="pointer-events: none" alt="airplane"></div>
+                        </div>
+                    </div>
+                    <div class="fan_set_timeB">
+                        <div class="btm btm5" data-name="timecancel" data-set="1"><span class="btm3_title" style="pointer-events: none">Отмена</span></div>
+                        <div class="btm btm5" data-name="enter" data-set="1"><span class="btm3_title" style="pointer-events: none">Установить</span></div>
+                    </div>
+                </div>
+            </div>
+        </main>  
+        <script src="./sk/js/browserMqtt.js"></script>
+        <script src="./sk/js/setting.js"></script>
+        <script src="./sk/js/script.js"></script>
+    </body>
+</html>
